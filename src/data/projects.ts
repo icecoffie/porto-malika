@@ -35,7 +35,7 @@ export const projects: Project[] = [
     title: "Trace",
     image: "/trace.webp",
     link: "https://github.com/icecoffie/trace",
-    preview: "https://traceker.dev",
+    preview: "https://trace-digital-check.emergent.host/",
     status: "Deployed",
     description: "Digital footprint tracker that checks if your email or phone number has been exposed in data breaches, provides exposure risk score, and offers concrete security recommendations.",
     summary: "Trace is a sophisticated digital privacy and security monitoring platform that empowers users to take control of their online identity and personal information security. The application scans multiple databases to detect if your email address or phone number has been compromised in data breaches, provides a personalized exposure risk score, and delivers actionable security recommendations tailored to your specific vulnerabilities. With Trace, users gain unprecedented visibility into their digital footprint and receive guidance to strengthen their personal cybersecurity posture.",
