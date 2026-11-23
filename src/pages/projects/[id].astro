@@ -32,9 +32,10 @@ const isHighlight = project.isHighlight || false;
 ---
 
 <Layout
-  title={`${project.title} - Project Detail`}
+  title={`${project.title}${project.status ? ` — ${project.status}` : ""} | Malika Shakila`}
   description={project.summary || project.description}
   ogImage={project.image}
+  ogType="article"
 >
   <main class="min-h-screen bg-[var(--background)] text-[var(--white)]">
     <!-- Navigation Back -->

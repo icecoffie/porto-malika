@@ -17,6 +17,11 @@ const {
 
 const site = Astro.site ?? new URL("https://malika.engineer");
 const canonicalUrl = canonical ?? new URL(Astro.url.pathname, site).toString();
+
+// Social preview images must be absolute URLs, so resolve any relative path against the site origin.
+const resolvedOgImage = /^https?:\/\//.test(ogImage)
+  ? ogImage
+  : new URL(ogImage, site).toString();
 ---
 
 <!doctype html>
@@ -51,7 +56,7 @@ const canonicalUrl = canonical ?? new URL(Astro.url.pathname, site).toString();
     <!-- Open Graph -->
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
-    <meta property="og:image" content={ogImage} />
+    <meta property="og:image" content={resolvedOgImage} />
     <meta property="og:url" content={canonicalUrl} />
     <meta property="og:type" content={ogType} />
     <meta property="og:site_name" content="Malika Shakila" />
@@ -60,7 +65,7 @@ const canonicalUrl = canonical ?? new URL(Astro.url.pathname, site).toString();
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={title} />
     <meta name="twitter:description" content={description} />
-    <meta name="twitter:image" content={ogImage} />
+    <meta name="twitter:image" content={resolvedOgImage} />
     <meta name="twitter:site" content="@msyncq" />
 
     <!-- JSON-LD -->

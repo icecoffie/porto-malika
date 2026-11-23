@@ -20,7 +20,7 @@ const LikeButton = () => {
     const initFirebase = async () => {
       try {
         const { doc, onSnapshot } = await import("firebase/firestore");
-        const { db } = await import("src/firebase");
+        const { db } = await import("../firebase");
 
         const likeDocRef = doc(db, "likes", "counter");
 
@@ -62,7 +62,7 @@ const LikeButton = () => {
 
     try {
       const { doc, updateDoc, increment } = await import("firebase/firestore");
-      const { db } = await import("src/firebase");
+      const { db } = await import("../firebase");
 
       const likeDocRef = doc(db, "likes", "counter");
       await updateDoc(likeDocRef, { likes: increment(1) });
