@@ -18,6 +18,22 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+    id: "siju-shop",
+    title: "Siju Shop",
+    image: "/sijushop.webp",
+    link: "https://github.com/icecoffie/Siju-Prod",
+    preview: "https://sijushop.com",
+    status: "Deployed",
+    description: "E-commerce storefront for browsing products, managing a cart, and checking out with a clean, mobile-first shopping experience.",
+    summary: "Siju Shop is an online store that gives small businesses a fast, modern storefront to sell their products. Customers can browse a catalog, filter and search items, add products to a cart, and complete checkout smoothly on any device. The platform focuses on a clean product presentation and a frictionless buying flow that works just as well on mobile as on desktop.",
+    techStack: ["React", "Node.js", "PostgreSQL", "Payment Gateway", "Tailwind CSS"],
+    useCases: ["Online Store", "Product Catalog", "Cart & Checkout", "Order Management"],
+    problemSolving: "Siju Shop lets sellers launch a professional online store without building e-commerce infrastructure from scratch, combining catalog management, cart, and secure checkout in one place.",
+    why: "Small sellers needed an affordable, good-looking online store that is easy to manage and smooth to buy from, instead of relying on cluttered marketplaces or chat-based ordering.",
+    how: "Built a responsive storefront with React and Tailwind CSS, a Node.js backend for products and orders, PostgreSQL for data, and an integrated payment gateway for secure checkout.",
+    what: "An e-commerce store with product browsing, search and filtering, cart management, and secure checkout, designed for a fast mobile-first shopping experience.",
+  },
+  {
     id: "tan-logistic",
     title: "Tan Logistic",
     image: "/tanlogistic.webp",
