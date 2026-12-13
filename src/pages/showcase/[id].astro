@@ -85,9 +85,21 @@ if (!item) {
           <p class="mb-2 text-xs font-semibold uppercase tracking-[0.18em] text-[var(--sec)]">Keep exploring</p>
           <h2 class="text-2xl font-semibold">More moments from my work</h2>
         </div>
-        <a href="/#showcase" class="inline-flex items-center gap-2 text-[var(--sec)] transition hover:text-[var(--sec-dark)]">
-          View all showcase items <span aria-hidden="true">&#8594;</span>
-        </a>
+        <div class="flex flex-col items-start gap-3">
+          {item.externalLink && (
+            <a
+              href={item.externalLink}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center gap-2 text-[var(--sec)] transition hover:text-[var(--sec-dark)]"
+            >
+              Watch the podcast on YouTube <span aria-hidden="true">&#8599;</span>
+            </a>
+          )}
+          <a href="/#showcase" class="inline-flex items-center gap-2 text-[var(--sec)] transition hover:text-[var(--sec-dark)]">
+            View all showcase items <span aria-hidden="true">&#8594;</span>
+          </a>
+        </div>
       </section>
 
     </div>

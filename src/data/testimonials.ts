@@ -36,7 +36,7 @@ export const screenshots: Screenshot[] = [
   },
   {
     id: "group-workshop",
-    title: "Group Workshop - System Design",
+    title: "Group Workshop: System Design",
     description: "Interactive group session covering scalable architecture patterns and best practices",
     image: "/screenshots/placeholder-3.webp",
     category: "Group Workshop"

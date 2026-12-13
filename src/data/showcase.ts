@@ -6,9 +6,27 @@ export interface ShowcaseItem {
   category: "Hackathon" | "Mentoring" | "Teaching" | "Competition" | "Project" | "Workshop" | "Event";
   description: string;
   date?: string;
+  externalLink?: string;
 }
 
 export const showcaseItems: ShowcaseItem[] = [
+  {
+    id: "siju-shop-soft-launch",
+    link: "/showcase/siju-shop-soft-launch",
+    text: "Siju Shop Soft Launch",
+    image: "/softlaunch-sijushop.webp",
+    category: "Project",
+    description: "My team and I developed Siju Shop as seventh semester Informatics students at Universitas Pamulang, as part of our graduation requirements. We presented the platform at its soft launch in the conference auditorium at UNPAM Viktor 2, attended by industry partners and program heads from across the university.",
+  },
+  {
+    id: "himtif-podcast",
+    link: "/showcase/himtif-podcast",
+    text: "HIMTIF Maha Suara Podcast",
+    image: "/podcast_himtif.webp",
+    category: "Event",
+    description: "I joined the HIMTIF Maha Suara podcast as a guest speaker for an episode titled “What If We Never Start?” The conversation explored the value of taking the first step, learning through action, and building confidence by beginning before everything feels perfect.",
+    externalLink: "https://www.youtube.com/watch?v=QXQcKA5ZHEc&t=363s",
+  },
   {
     id: "saferoute2",
     link: "/showcase/saferoute2",

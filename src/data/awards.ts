@@ -12,7 +12,7 @@ export interface Award {
 export const awards: Award[] = [
   {
     id: "national-sains-olympiad",
-    title: "Top 1 - National Science Olympiad (Informatics)",
+    title: "Top 1 National Science Olympiad (Informatics)",
     image: "/sertifikat-komputer4.webp",
     description: "Highest achievement in the National Science Olympiad for Informatics category, demonstrating excellence in programming and algorithmic problem-solving skills. Achieved 1st place nationally among thousands of participants across Indonesia.",
     link: "https://www.linkedin.com/in/malikashkl/details/featured/1635550991999/single-media-viewer/?profileId=ACoAAD0wJn4BNShVktM_5xYO90hGobMjWQKvfw0",
@@ -27,7 +27,7 @@ export const awards: Award[] = [
   },
   {
     id: "emergent-building-competition",
-    title: "Finalist - Emergent Building Indonesia & France Competition",
+    title: "Finalist, Emergent Building Indonesia & France Competition",
     image: "/emergent1.png",
     description: "Ranked in the top 10 most upvoted projects in both Emergent Building Indonesia and Emergent Building France competitions, competing against innovative startups and tech projects from across Indonesia and France with the Trace digital footprint tracker.",
     link: "https://app.emergent.sh/showcase/building-indonesia/28caa09d-9fd1-4f73-a257-5096c565c8a5?utm_source=share",
@@ -37,7 +37,7 @@ export const awards: Award[] = [
   },
   {
     id: "top-global-othello",
-    title: "Top 1 Global - Othello Online Game",
+    title: "Top 1 Global in Othello Online Game",
     image: "/sertifikat-othello.webp",
     description: "Certificate of Appreciation for achieving and maintaining the verified rank of Top Global 1 in Othello Game Online, with an unprecedented winning streak of 27 consecutive matches, defeating a field of over 2,000 competing players.",
     link: "https://testy.msync.my.id",
@@ -56,7 +56,7 @@ export const awards: Award[] = [
   },
   {
     id: "coding-challenge-top2",
-    title: "Top 2 - Coding Challenge Faculty of Computer Science",
+    title: "Top 2 Coding Challenge, Faculty of Computer Science",
     image: "/sertifikat-coding.webp",
     description: "Second place award in faculty-level coding competition, demonstrating strong algorithmic skills and implementation capabilities.",
     link: "https://www.instagram.com/p/DBXg9ptzvJg/?img_index=2",
@@ -65,7 +65,7 @@ export const awards: Award[] = [
   },
   {
     id: "hackathon-2026",
-    title: "Top 2 - Hackathon 2026 \"Innovating Beyond The Code\"",
+    title: "Top 2, Hackathon 2026: \"Innovating Beyond The Code\"",
     image: "/sertifikat-hackathon.webp",
     description: "2nd Place award at Hackathon 2026 with theme \"Innovating Beyond The Code\" for building Safe Route a realtime safety navigation mobile app that routes users away from crime hotspots and sends instant SOS via WhatsApp & Telegram. Built by Team MATA: Malika, Aisyah, Tohari, and Ali.",
     link: "https://github.com/icecoffie/safe-route",
@@ -78,13 +78,22 @@ export const awards: Award[] = [
   },
   {
     id: "motivational-speaker-women-empowerment",
-    title: "Motivational Speaker - Women's Empowerment & Independence",
+    title: "Motivational Speaker for Women's Empowerment & Independence",
     image: "/sertifikat-narasumber.webp",
     description: "Recognition as a motivational speaker dedicated to inspiring young women to become empowered figures and promoting the spirit of emancipation and independence for women. This certificate acknowledges contributions to women's empowerment through motivational speaking and community engagement.",
     link: "#",
     date: "2026",
     issuer: "Women Empowerment Foundation",
     certificates: ["/sertifikat-narasumber.webp"],
+  },
+  {
+    id: "himtif-podcast-speaker",
+    title: "Guest Speaker, HIMTIF Maha Suara Podcast",
+    image: "/sertifikat_podcast_himtif.webp",
+    description: "Recognized as a guest speaker on the HIMTIF Maha Suara podcast for the episode “What If We Never Start?” The conversation focused on overcoming hesitation, taking the first step, and learning by doing.",
+    link: "https://www.youtube.com/watch?v=QXQcKA5ZHEc&t=363s",
+    issuer: "HIMTIF Maha Suara",
+    certificates: ["/sertifikat_podcast_himtif.webp"],
   },
   {
     id: "ibm-ai-agent-builder",
@@ -116,7 +125,7 @@ export const awards: Award[] = [
   },
   {
     id: "best-design-structure",
-    title: "Top 1 - Best Design Structure For Web App",
+    title: "Top 1 Best Design Structure for Web App",
     image: "/sertifikat-bestdesign.webp",
     description: "Recognition for outstanding web app design structure, acknowledging expertise in frontend architecture and user experience design.",
     link: "https://www.linkedin.com/feed/update/urn:li:activity:7365386417952215040/",

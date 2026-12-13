@@ -1,11 +1,12 @@
 ---
 import Lanyard from "../React/Lanyard.tsx";
 import SkillsList from "../React/SkillsList.tsx";
+import TechText from "../React/TechText.jsx";
 import HoverPreview from "./ui/hover-preview";
 ---
 
-<section class="text-[var(--white)] mt-12 md:mt-0" id="home">
-  <div class="max-w-5xl mx-auto space-y-8 md:pt-36 pb-0">
+<section class="text-[var(--white)] mt-16 md:mt-0" id="home">
+  <div class="max-w-5xl mx-auto space-y-8 pt-4 md:pt-36 pb-0">
     <div class="text-left space-y-4">
       <!-- Intro -->
       <p class="text-md md:text-lg text-[var(--white-icon)]">
@@ -16,21 +17,35 @@ import HoverPreview from "./ui/hover-preview";
           </span>
       </p>
       <div
-        class="flex flex-col lg:flex-row lg:items-center space-y-4 lg:space-y-0 lg:space-x-8 md:gap-4"
+        class="flex flex-col items-start gap-2 md:gap-3"
       >
-       <h1 class="text-[var(--white)] text-5xl md:text-6xl font-medium text-pretty leading-none">
-        <span class="sr-only">Malika Shakila</span>
-        Frontend <br /> Engineer
+       <h1 class="text-[var(--white)] w-full lg:w-[620px]">
+        <span class="sr-only">Software Engineer</span>
+        <TechText
+          client:load
+          text="Software Engineer"
+          fontWeight={600}
+          fontSize={150}
+          reveal="letter"
+          dashLength={4}
+          dashGap={2}
+          specks={15}
+          intro="none"
+          introDuration={2}
+          clickKick
+          guides={false}
+          className="hero-tech-text"
+        />
       </h1>
 
-        <p class="text-md max-w-3xl md:text-2xl text-[var(--white-icon)] leading-relaxed">
+        <p class="text-base max-w-3xl sm:text-lg md:text-xl text-[var(--white-icon)] leading-relaxed">
           <HoverPreview client:visible />
         </p>
       </div>
 
 
       <!-- Social Icons -->
-      <div class="flex justify-start gap-2 pt-3 md:pt-6">
+      <div class="flex flex-wrap justify-start gap-2 pt-4 md:pt-6">
         <!-- GitHub -->
         <a
           target="_blank"
@@ -87,7 +102,7 @@ import HoverPreview from "./ui/hover-preview";
       </div>
 
       <!-- Stats Counter -->
-      <div class="flex flex-wrap gap-8 md:gap-12 pt-8">
+      <div class="grid grid-cols-3 gap-4 sm:flex sm:flex-wrap sm:gap-8 md:gap-12 pt-8">
         <div class="text-center md:text-left">
           <p class="counter text-3xl font-bold text-white" data-target="1000" data-suffix="+">0</p>
           <p class="text-sm text-[var(--white-icon)]">Clients</p>
@@ -106,7 +121,7 @@ import HoverPreview from "./ui/hover-preview";
     <!-- Skills + Lanyard -->
     <div class="flex flex-col lg:flex-row items-start gap-8">
       <SkillsList client:visible />
-      <div class="w-full h-[560px] lg:h-[620px]">
+      <div class="w-full h-[420px] sm:h-[500px] lg:h-[620px]">
         <Lanyard
           client:only="react"
           position={[0, 0, 18]}

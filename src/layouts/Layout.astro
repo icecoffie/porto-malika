@@ -9,7 +9,7 @@ interface Props {
 
 const {
   title,
-  description = "Malika Shakila is a frontend engineer, UI/UX designer, mentor, and founder building thoughtful digital products, creative web experiences, and technology driven businesses from idea to launch.",
+  description = "Malika Shakila is a software engineer, UI/UX designer, mentor, and founder building thoughtful digital products, creative web experiences, and technology driven businesses from idea to launch.",
   canonical,
   ogImage = "https://malika.engineer/preview.png",
   ogType = "website",
@@ -77,21 +77,21 @@ const resolvedOgImage = /^https?:\/\//.test(ogImage)
       "alternateName": ["Malsky"],
       "url": "https://malika.engineer",
       "image": "https://malika.engineer/me.webp",
-      "jobTitle": "Frontend Engineer",
-      "description": "Frontend Engineer & UI/UX Mentor building modern web applications with Astro, React, and Next.js.",
+      "jobTitle": "Software Engineer",
+      "description": "Software Engineer & UI/UX Mentor building modern web applications with Astro, React, and Next.js.",
       "sameAs": [
         "https://github.com/icecoffie",
         "https://linkedin.com/in/malikashkl",
         "https://twitter.com/msyncq"
       ],
-      "knowsAbout": ["Software Engineering", "Frontend Engineer" , "UI/UX", "Astro", "React", "Next.js", "Web Performance"]
+      "knowsAbout": ["Software Engineering", "UI/UX", "Astro", "React", "Next.js", "Web Performance"]
     }
     </script>
 
     <title>{title}</title>
   </head>
 
-  <body class="bg-[--background] sm:px-28 lg:px-20 px-9">
+  <body class="bg-[--background] px-4 sm:px-6 md:px-8 lg:px-20">
     <slot />
   </body>
 </html>
@@ -111,6 +111,27 @@ const resolvedOgImage = /^https?:\/\//.test(ogImage)
     box-sizing: border-box;
     padding: 0;
     margin: 0;
+  }
+
+  html,
+  body {
+    overflow-x: hidden;
+  }
+
+  .hero-tech-text.tech-text {
+    height: 116px;
+  }
+
+  @media (min-width: 640px) {
+    .hero-tech-text.tech-text {
+      height: 144px;
+    }
+  }
+
+  @media (min-width: 1024px) {
+    .hero-tech-text.tech-text {
+      height: 180px;
+    }
   }
     .sr-only {
     position: absolute;

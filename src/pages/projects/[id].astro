@@ -10,7 +10,9 @@ export function getStaticPaths() {
   const allProjects = [
     ...highlightProjects.map(p => ({ ...p, isHighlight: true })),
     ...projects.map(p => ({ ...p, isHighlight: false }))
-  ];
+  ].filter((project, index, list) =>
+    list.findIndex(candidate => candidate.id === project.id) === index
+  );
   
   return allProjects.map((project) => ({
     params: { id: project.id },
@@ -29,6 +31,8 @@ if (!project) {
 }
 
 const isHighlight = project.isHighlight || false;
+const sourceLink = project.link && project.link !== project.preview ? project.link : null;
+const sourceLinkLabel = project.link?.includes("github.com") ? "View on GitHub" : "View Project Link";
 ---
 
 <Layout
@@ -322,14 +326,16 @@ const isHighlight = project.isHighlight || false;
         >
           Open Live Preview
         </a>
-        <a
-          href={project.link}
-          target="_blank"
-          rel="noopener noreferrer"
-          class="flex-1 px-6 py-3 rounded-lg border border-[var(--sec)] text-[var(--sec)] font-semibold hover:bg-[var(--sec)]/10 transition text-center"
-        >
-          View on GitHub
-        </a>
+        {sourceLink && (
+          <a
+            href={sourceLink}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="flex-1 px-6 py-3 rounded-lg border border-[var(--sec)] text-[var(--sec)] font-semibold hover:bg-[var(--sec)]/10 transition text-center"
+          >
+            {sourceLinkLabel}
+          </a>
+        )}
       </section>
 
       <!-- Back to Projects -->

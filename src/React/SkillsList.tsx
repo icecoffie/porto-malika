@@ -71,7 +71,7 @@ const SkillsList = () => {
     <h2 className="text-lg text-[var(--sec)] mb-2 shiny-sec">
       My Services
     </h2>
-    <h3 className="text-4xl md:text-5xl font-medium mb-6 text-[var(--white)]">
+    <h3 className="text-3xl sm:text-4xl md:text-5xl font-medium mb-6 text-[var(--white)]">
       What I do?
     </h3>
 
@@ -85,7 +85,7 @@ const SkillsList = () => {
               onClick={() => toggleItem(category)}
               aria-expanded={openItem === category}
               aria-controls={`panel-${category}`}
-              className="md:w-[400px] w-full bg-[#1414149c] rounded-2xl text-left hover:bg-opacity-80 transition border border-[var(--white-icon-tr)] flex items-center gap-3 p-4"
+              className="w-full max-w-[400px] bg-[#1414149c] rounded-2xl text-left hover:bg-opacity-80 transition border border-[var(--white-icon-tr)] flex items-center gap-3 p-3 sm:p-4"
             >
               {CategoryIcons[category as keyof typeof CategoryIcons]}
               <span className="flex-grow text-[var(--white)] text-lg truncate">

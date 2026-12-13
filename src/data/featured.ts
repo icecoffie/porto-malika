@@ -31,6 +31,61 @@ export interface HighlightProject {
 
 export const highlightProjects: HighlightProject[] = [
   {
+    id: "kala-event",
+    title: "Kala Event",
+    image: "/kalaevent.webp",
+    link: "https://kalaevent.my.id",
+    preview: "https://kalaevent.my.id",
+    status: "Startup under Msync",
+    tier: "S",
+    tagline: "A new way to keep the memories of every event alive",
+    description: "Kala Event brings together a virtual photobooth, digital invitations, and a QR powered verified guestbook. Hosts can choose from more than 20 free ready to use themes, while guests join from their phones without waiting for a physical booth.",
+
+    why: "Hosts want to make events memorable and collect guest moments without adding queues, physical booth equipment, or complicated setup.",
+
+    how: "I am building Kala Event under Msync as an integrated event experience, combining QR access, a virtual photobooth, digital invitations, and a guestbook with free themes.",
+
+    what: "An event platform for digital invitations, virtual photo moments, and QR based guestbook entries, with more than 20 free themes.",
+
+    impact: "Kala Event gives hosts and guests a simple way to share and preserve event memories through their phones.",
+
+    techStack: [],
+
+    features: [
+      "Virtual photobooth guests can use on their phones",
+      "Digital invitations for important occasions",
+      "QR based guestbook for verified guest entries",
+      "More than 20 free ready to use themes",
+      "Guest participation without queues at a physical booth"
+    ],
+
+    problem: "Traditional event photo booths can create queues, while invitations and guest messages are often handled across separate tools.",
+
+    solution: "Kala Event combines invitations, a virtual photobooth, and a QR guestbook in one experience that guests can access from their phones.",
+
+    results: [
+      { metric: "Ready to Use Themes", value: "20+" },
+      { metric: "Event Access", value: "QR Code" },
+      { metric: "Photobooth", value: "Virtual" },
+      { metric: "Platform", value: "Startup under Msync" }
+    ],
+
+    timeline: "Ongoing startup",
+    role: "Founder and Product Builder",
+
+    challenges: [
+      "Bringing several event experiences together in one platform",
+      "Making guest participation simple on mobile devices",
+      "Offering flexible themes for different kinds of occasions"
+    ],
+
+    learnings: [
+      "Event experiences work best when guests can join with minimal friction",
+      "A clear product can connect practical event tools with lasting memories",
+      "Ready to use themes help hosts personalize an event quickly"
+    ]
+  },
+  {
     id: "cosmic",
     title: "Cosmic Agency",
     image: "/cosmic.webp",
@@ -209,7 +264,7 @@ export const highlightProjects: HighlightProject[] = [
     title: "Matrix Sync Tech",
     image: "/msync.webp",
     link: "https://github.com/icecoffie/msync-tech",
-    preview: "https://matrixsync.app",
+    preview: "https://msync.web.id",
     status: "Live Product",
     tier: "S",
     tagline: "Official tech service company website",

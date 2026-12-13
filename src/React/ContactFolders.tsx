@@ -11,7 +11,7 @@ export default function ContactFolders() {
     <div style={{ display: 'flex', justifyContent: 'center' }}>
       <Folder
         color="#007bff"
-        size={2.2}
+        size={1.25}
         items={[
           <div style={paperStyle}>
             <span style={{ fontSize: 10 }}>🚀</span>

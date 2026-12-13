@@ -16,8 +16,8 @@ import ContactFolders from "../React/ContactFolders.tsx";
     <!-- Two-column on desktop, stacked on mobile -->
     <div class="flex flex-col md:flex-row gap-4 sm:gap-8 md:gap-12 lg:gap-16 items-stretch md:items-center">
 
-      <!-- LEFT: folder — scaled down & centered on mobile so it doesn't overlap -->
-      <div class="w-full md:w-48 lg:w-60 md:flex-shrink-0 flex justify-center scale-60 sm:scale-75 md:scale-90 lg:scale-100 origin-top md:origin-left -my-6 sm:-my-4 md:my-0">
+      <!-- LEFT: folder -->
+      <div class="contact-folder w-full md:w-48 lg:w-60 md:flex-shrink-0 flex justify-center items-center">
         <ContactFolders client:visible />
       </div>
 
@@ -77,6 +77,18 @@ import ContactFolders from "../React/ContactFolders.tsx";
     </div>
   </div>
 </section>
+
+<style>
+  #contact .contact-folder {
+    min-height: 150px;
+  }
+
+  @media (min-width: 768px) {
+    #contact .contact-folder {
+      min-height: 180px;
+    }
+  }
+</style>
 
 <script>
   const form = document.getElementById("contact-form") as HTMLFormElement | null;
