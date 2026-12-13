@@ -380,7 +380,7 @@ export const highlightProjects: HighlightProject[] = [
     title: "Orbit Awards",
     image: "/orbitawards.webp",
     link: "https://github.com/icecoffie/orbit-awards",
-    preview: "https://orbitawards.matrixsync.app",
+    preview: "https://orbitawards.msync.my.id",
     status: "Live Product",
     tier: "S",
     tagline: "Platform to showcase and nominate tech projects and talents",
